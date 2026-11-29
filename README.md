@@ -650,3 +650,38 @@ Made with 🔍 by **Praharsh Kumar**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-praharshkumar23-blue?logo=linkedin)](https://linkedin.com/in/praharshkumar23)
 [![GitHub](https://img.shields.io/badge/GitHub-praharshkumar23-black?logo=github)](https://github.com/praharshkumar23)
+
+
+## Beginner-Friendly Terms & Safe Use
+
+| Term | Plain-English meaning |
+|---|---|
+| **Phishing** | A social-engineering attempt to trick a person into giving up information or interacting with malicious content. |
+| **URL** | The address of a website or online resource. A URL can include a scheme, host, path, and query string. |
+| **WHOIS / domain age** | WHOIS may show registration information; domain age is one clue, not proof of malicious intent. New legitimate domains also exist. |
+| **Static analysis** | Reviewing URL structure and text without loading the website. |
+| **Redirect chain** | The sequence of web addresses a browser is sent through before reaching the final page. |
+| **Email headers** | Technical metadata attached to an email, including sender routing and authentication results. |
+| **SPF** | Sender Policy Framework — a DNS-based mechanism that helps identify which mail servers are authorized to send for a domain. |
+| **DKIM** | DomainKeys Identified Mail — a digital signature that helps verify that an email was authorized by a domain and was not altered in transit. |
+| **DMARC** | A policy that tells receiving mail systems how to handle messages that fail SPF and/or DKIM alignment checks, and can provide reports. |
+| **Reply-To mismatch** | A difference between the displayed sender address and the address where replies are directed; it can be suspicious but may also be legitimate. |
+| **VirusTotal / AbuseIPDB** | External reputation services. Their results provide context, not a definitive verdict. |
+| **Risk score** | A score derived from configured signals. It should be used to prioritize review, not as proof or a calibrated probability. |
+| **Bulk CSV scan** | Processing multiple records from a comma-separated values file in one operation. |
+| **IOC** | An Indicator of Compromise, such as a suspicious URL, IP, domain, or file hash. |
+
+### Safe handling and validation
+
+Treat scanner output as analyst assistance, not an automatic final decision. Check the underlying signals, verify the domain and email context, and document uncertainty. Do not submit internal or sensitive URLs to public scanning services without permission. Keep API keys outside source code and never upload them to GitHub.
+
+
+---
+
+## Maintainer & Learning Notes
+
+Maintained by **Praharsh Kumar** as part of an entry-level cybersecurity and technical learning portfolio. This README is written to help beginners understand the purpose of the project and the terms used in it.
+
+When reusing any dataset, screenshot, sample log, code, or other third-party material, keep the original author's credit and follow the source project's license. Existing source references in this README are retained.
+
+[GitHub](https://github.com/praharshkumar23) · [LinkedIn](https://www.linkedin.com/in/praharshkumar23)
